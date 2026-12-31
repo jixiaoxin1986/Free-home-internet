@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇨🇴 CO 02 - xiaohe
   type: ss
   server: 78.105.114.18
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇨🇴 CO 04 - xiaohe
   type: vmess
   server: 78.105.114.15
